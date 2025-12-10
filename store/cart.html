@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOOD - Корзина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">
+                <a href="index.html">MOOD.</a>
+            </h1>
+            <div class="header-center">
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#d" class="nav-link">Новинки</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="#d" class="nav-link">О бренде</a></li>
+                        <li><a href="sales.html" class="nav-link">Акции</a></li>
+                    </ul>
+                </nav>
+                <nav class="icons-nav">
+                    <ul class="icons-list">
+                        <li>
+                            <a href="#d" class="icon-link">
+                                <img src="images/search-icon.svg" alt="Поиск">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="cart.html" class="icon-link">
+                                <img src="images/basket-icon.svg" alt="Корзина">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="auth.html" class="icon-link">
+                                <img src="images/user-icon.svg" alt="Аккаунт">
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <hr class="header-divider">
+
+    <main class="cart-main">
+        <div class="cart-container">
+            <div class="cart-left">
+                <div class="cart-title-section">
+                    <h2 class="cart-title">КОРЗИНА: 2 ТОВАРА</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="item-image">
+                        <img src="images/product2.jpg" alt="ШУБА ИЗ ЭКОМЕХА">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">ШУБА ИЗ ЭКОМЕХА</h3>
+                        <p class="item-art">Арт: 5450544144</p>
+                        <p class="item-variant">серо-бежевый, S, кол-во: 1</p>
+                        <div class="quantity-section">
+                            <button class="quantity-btn minus-btn">+</button>
+                            <span class="quantity">1 шт</span>
+                            <button class="quantity-btn plus-btn">-</button>
+                        </div>
+                    </div>
+                    <div class="item-actions">
+                        <div class="action-icons">
+                            <button class="action-btn">
+                                <img src="images/Trash.svg" alt="Удалить">
+                            </button>
+                            <button class="action-btn">
+                                <img src="images/heart-icon.svg" alt="Избранное">
+                            </button>
+                        </div>
+                        <div class="item-price">6 990 ₽</div>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="item-image">
+                        <img src="images/product1.jpg" alt="УКОРОЧЕННАЯ КУРТКА">
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">УКОРОЧЕННАЯ КУРТКА</h3>
+                        <p class="item-art">Арт: 5450544145</p>
+                        <p class="item-variant">черный, M, кол-во: 1</p>
+                        <div class="quantity-section">
+                            <button class="quantity-btn minus-btn">+</button>
+                            <span class="quantity">1 шт</span>
+                            <button class="quantity-btn plus-btn">-</button>
+                        </div>
+                    </div>
+                    <div class="item-actions">
+                        <div class="action-icons">
+                            <button class="action-btn">
+                                <img src="images/Trash.svg" alt="Удалить">
+                            </button>
+                            <button class="action-btn">
+                                <img src="images/heart-icon.svg" alt="Избранное">
+                            </button>
+                        </div>
+                        <div class="item-price">3 290 ₽</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-right">
+                <h3 class="order-title">ВАШ ЗАКАЗ</h3>
+
+                <div class="promo-section">
+                    <input type="text" placeholder="ВВЕДИТЕ ПРОМОКОД" class="promo-input">
+                    <button class="promo-arrow">
+                        <img src="images/strelka-banner-black.svg" alt="Применить">
+                    </button>
+                </div>
+
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span>Товары (2):</span>
+                        <span>10 280 ₽</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Доставка:</span>
+                        <span>0 ₽</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Скидка:</span>
+                        <span>0 ₽</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Итого:</span>
+                        <span>10 280₽</span>
+                    </div>
+                </div>
+
+                <a href="zakaz.html">
+                    <button class="checkout-btn">ОПЛАТИТЬ ЗАКАЗ</button>
+                </a>
+            </div>
+        </div>
+    </main>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>
+                    <a href="index.html">MOOD.</a>
+                </h3>
+                <p>Присоединяйся к сообществу</p>
+                <div class="social-icons">
+                    <ul>
+                        <li>
+                            <a href="#d">
+                                <img src="images/Facebook-icon.svg" alt="Facebook" width="30" height="30">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#d">
+                                <img src="images/VK-icon.svg" alt="Vk" width="30" height="30">
+                            </a>
+
+                        </li>
+                        <li>
+                            <a href="#d">
+                                <img src="images/Telegram-icon.svg" alt="Telegram" width="30" height="30">
+                            </a>
+
+                        <li>
+                            <a href="#d">
+                                <img src="images/Instagram-icon.svg" alt="Instagram" width="30" height="30">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h4>ПОМОЩЬ</h4>
+                    <ul>
+                        <li><a href="#d">Проверить статус заказа</a></li>
+                        <li><a href="#d">Доставка и оплата</a></li>
+                        <li><a href="#d">Обмен и возврат</a></li>
+                        <li><a href="#d">Таблица размеров</a></li>
+                        <li><a href="#d">Как отличить подделку</a></li>
+                        <li><a href="#d">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>О КОМПАНИИ</h4>
+                    <ul>
+                        <li><a href="#d">О нас</a></li>
+                        <li><a href="#d">Новости и события</a></li>
+                        <li><a href="#d">Карьера в компании</a></li>
+                        <li><a href="#d">Оптовым клиентам</a></li>
+                        <li><a href="#d">Контакты</a></li>
+                        <li><a href="#d">Карта сайта</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>ПОЛИТИКА</h4>
+                    <ul>
+                        <li><a href="#d">Договор оферты</a></li>
+                        <li><a href="#d">Политика конфиденциальности</a></li>
+                        <li><a href="#d">Бонусная программа</a></li>
+                        <li><a href="#d">Подарочные сертификаты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 MOOD. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+</body>
+
+</html>

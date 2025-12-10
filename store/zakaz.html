@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOOD - Оформление заказа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">
+                <a href="index.html">MOOD.</a>
+            </h1>
+            <div class="header-center">
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#d" class="nav-link">Новинки</a></li>
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="#d" class="nav-link">О бренде</a></li>
+                        <li><a href="sales.html" class="nav-link">Акции</a></li>
+                    </ul>
+                </nav>
+                <nav class="icons-nav">
+                    <ul class="icons-list">
+                        <li>
+                            <a href="#d" class="icon-link">
+                                <img src="images/search-icon.svg" alt="Поиск">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="cart.html" class="icon-link">
+                                <img src="images/basket-icon.svg" alt="Корзина">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="auth.html" class="icon-link">
+                                <img src="images/user-icon.svg" alt="Аккаунт">
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <hr class="header-divider">
+
+    <main class="checkout-main">
+        <div class="exit-wrapper">
+            <img class="zakaz-exit" src="images/exit-button.svg" alt="Выход">
+        </div>
+         <form action="index.html" method="GET" class="checkout-form">
+            <div class="checkout-container">
+                
+                <section class="checkout-left">
+                    <section class="checkout-section">
+                        <h2 class="section-title">АДРЕС ДОСТАВКИ</h2>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label">населённый<br>пункт</label>
+                            <div class="checkout-field">
+                                <input type="text" class="checkout-input city-input" placeholder="город" value="Казань" required>
+                            </div>
+                        </div>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label"></label>
+                            <div class="checkout-field">
+                                <input type="text" class="checkout-input" placeholder="улица и дом" required>
+                            </div>
+                        </div>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label"></label>
+                            <div class="checkout-field">
+                                <div style="display: flex; gap: 20px;">
+                                    <input type="text" class="checkout-input" placeholder="кв." style="width: 48%;">
+                                    <input type="text" class="checkout-input" placeholder="домофон" style="width: 48%;">
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label"></label>
+                            <div class="checkout-field">
+                                <div style="display: flex; gap: 20px;">
+                                    <input type="text" class="checkout-input" placeholder="подъезд" style="width: 48%;">
+                                    <input type="text" class="checkout-input" placeholder="этаж" style="width: 48%;">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <section class="checkout-section">
+                        <div class="checkout-form-row">
+                            <label class="checkout-label">способ<br>доставки</label>
+                            <div class="checkout-field">
+                                <div class="checkout-radio-group delivery-radio-group">
+                                    <div class="checkout-radio-option delivery-option">
+                                        <input type="radio" id="courier" name="delivery" value="courier" checked>
+                                        <label for="courier">курьер</label>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="checkout-radio-option delivery-option">
+                                        <input type="radio" id="pickup" name="delivery" value="pickup">
+                                        <label for="pickup">самовывоз</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <section class="checkout-section">
+                        <h2 class="section-title">ПОЛУЧАТЕЛЬ</h2>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label">контакты</label>
+                            <div class="checkout-field">
+                            <input type="tel" class="checkout-input" pattern="^[\+\s0-9\-\(\)]{10,20}$" placeholder="+ 7  ___-___-__-__"
+                                title="Введите номер телефона. Пример: +7 (999) 999-99-99" required>
+                            </div>
+                        </div>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label">email</label>
+                            <div class="checkout-field">
+                                <input type="email" class="checkout-input" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                    placeholder="email" required>
+                            </div>
+                        </div>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label">ваши<br>данные</label>
+                            <div class="checkout-field">
+                                <input type="text" class="checkout-input" placeholder="фамилия" required
+                                    style="margin-bottom: 20px;">
+                                <input type="text" class="checkout-input" placeholder="имя" required
+                                    style="margin-bottom: 20px;">
+                                <input type="text" class="checkout-input" placeholder="отчество">
+                            </div>
+                        </div>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label"></label>
+                            <div class="checkout-field">
+                                <div class="checkbox-option">
+                                    <input type="checkbox" id="consent" name="consent" required>
+                                    <label for="consent" class="checkbox-custom"></label>
+                                    <label for="consent" class="consent-text">я даю <span>согласие</span> на передачу моих
+                                        персональных данных с целью осуществления доставки (возврата) товара третьим
+                                        лицам</label>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+    
+                    <section class="checkout-section">
+                        <h2 class="section-title">СПОСОБ ОПЛАТЫ</h2>
+    
+                        <div class="checkout-form-row">
+                            <label class="checkout-label"></label>
+                            <div class="checkout-field">
+                                <div class="checkout-radio-group">
+                                    <div class="checkout-radio-option">
+                                        <div class="radio-left">
+                                            <input type="radio" id="sbp" name="payment" value="sbp" checked>
+                                            <label for="sbp">СБП</label>
+                                        </div>
+                                        <img src="images/pay1.svg" alt="СБП">
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="checkout-radio-option">
+                                        <div class="radio-left">
+                                            <input type="radio" id="card" name="payment" value="card">
+                                            <label for="card">оплата картой</label>
+                                        </div>
+                                        <img src="images/pay2.svg" alt="оплата картой">
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="checkout-radio-option">
+                                        <div class="radio-left">
+                                            <input type="radio" id="sberpay" name="payment" value="sberpay">
+                                            <label for="sberpay">SberPay</label>
+                                        </div>
+                                        <img src="images/pay3.svg" alt="SberPay">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+    
+                <aside class="checkout-right">
+                    <div class="order-summary">
+                        <h2 class="section-title">СУММА ЗАКАЗА</h2>
+    
+                        <div class="promo-section">
+                            <input type="text" class="promo-input" placeholder="ВВЕДИТЕ ПРОМОКОД" name="promocode">
+                            <button type="button" class="promo-arrow">
+                                <img src="images/strelka-banner-black.svg" alt="Применить">
+                            </button>
+                        </div>
+    
+                        <div class="price-breakdown">
+                            <div class="price-row">
+                                <span>Стоимость товаров:</span>
+                                <span>10 289 ₽</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Доставка:</span>
+                                <span>0 ₽</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>ИТОГО:</span>
+                                <span>10 289 ₽</span>
+                            </div>
+                        </div>
+    
+                        <button type="submit" formaction="index.html" class="checkout-submit-btn">
+                            <img src="images/pay1.svg" alt="СБП" class="btn-icon">
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </form>
+    </main>
+<footer>
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>
+                    <a href="index.html">MOOD.</a>
+                </h3>
+                <p>Присоединяйся к сообществу</p>
+                <div class="social-icons">
+                    <ul>
+                        <li>
+                            <a href="#d">
+                                <img src="images/Facebook-icon.svg" alt="Facebook" width="30" height="30">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#d">
+                                <img src="images/VK-icon.svg" alt="Vk" width="30" height="30">
+                            </a>
+
+                        </li>
+                        <li>
+                            <a href="#d">
+                                <img src="images/Telegram-icon.svg" alt="Telegram" width="30" height="30">
+                            </a>
+
+                        <li>
+                            <a href="#d">
+                                <img src="images/Instagram-icon.svg" alt="Instagram" width="30" height="30">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h4>ПОМОЩЬ</h4>
+                    <ul>
+                        <li><a href="#d">Проверить статус заказа</a></li>
+                        <li><a href="#d">Доставка и оплата</a></li>
+                        <li><a href="#d">Обмен и возврат</a></li>
+                        <li><a href="#d">Таблица размеров</a></li>
+                        <li><a href="#d">Как отличить подделку</a></li>
+                        <li><a href="#d">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>О КОМПАНИИ</h4>
+                    <ul>
+                        <li><a href="#d">О нас</a></li>
+                        <li><a href="#d">Новости и события</a></li>
+                        <li><a href="#d">Карьера в компании</a></li>
+                        <li><a href="#d">Оптовым клиентам</a></li>
+                        <li><a href="#d">Контакты</a></li>
+                        <li><a href="#d">Карта сайта</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>ПОЛИТИКА</h4>
+                    <ul>
+                        <li><a href="#d">Договор оферты</a></li>
+                        <li><a href="#d">Политика конфиденциальности</a></li>
+                        <li><a href="#d">Бонусная программа</a></li>
+                        <li><a href="#d">Подарочные сертификаты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 MOOD. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+</body>
+
+</html>
